@@ -1,6 +1,16 @@
 {
-    "yusuf": {"lisans": "Pesto6034", "sure_gun": 9999, "hwid": "106650988296671", "kim_bu": "@yusufAytekin"},
-    "user_x9b2": {"lisans": "AYT-7D-K9M2", "sure_gun": 7},
-    "user_m4k2": {"lisans": "AYT-7D-P4T1", "sure_gun": 7},
-    "pro_b9x2": {"lisans": "AYT-30D-V4C2", "sure_gun": 30}
+    "admin":     {"lisans": "Pesto6034", "sure_gun": 9999, "hwid": "106650988296671", "kim_bu": "@yusufAytekin", "plan": "pro"},
+    "user_x9b2": {"lisans": "AYT-7D-K9M2",  "sure_gun": 7},
+    "user_m4k2": {"lisans": "AYT-7D-P4T1",  "sure_gun": 7},
+    "pro_b9x2":  {"lisans": "AYT-30D-V4C2", "sure_gun": 30, "plan": "pro"},
+
+    "user_ds9w": {"lisans": "AYT-7D-6TGQ",  "sure_gun": 7},
+    "user_d97b": {"lisans": "AYT-7D-FH9C",  "sure_gun": 7},
+    "user_38bb": {"lisans": "AYT-30D-22QE", "sure_gun": 30},
+    "user_yy5f": {"lisans": "AYT-30D-AVQ9", "sure_gun": 30},
+
+    "pro_27z6":  {"lisans": "AYT-7D-KAB7",  "sure_gun": 7,  "plan": "pro"},
+    "pro_cj7k":  {"lisans": "AYT-7D-JYL7",  "sure_gun": 7,  "plan": "pro"},
+    "pro_aq42":  {"lisans": "AYT-30D-WACC", "sure_gun": 30, "plan": "pro"},
+    "pro_ntzz":  {"lisans": "AYT-30D-QYVX", "sure_gun": 30, "plan": "pro"}
 }
