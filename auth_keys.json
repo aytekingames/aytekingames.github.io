@@ -12,5 +12,6 @@
     "pro_27z6":  {"lisans": "AYT-7D-KAB7",  "sure_gun": 7,  "plan": "pro"},
     "pro_cj7k":  {"lisans": "AYT-7D-JYL7",  "sure_gun": 7,  "plan": "pro"},
     "pro_aq42":  {"lisans": "AYT-30D-WACC", "sure_gun": 30, "plan": "pro"},
-    "pro_ntzz":  {"lisans": "AYT-30D-QYVX", "sure_gun": 30, "plan": "pro"}
+    "pro_ntzz":  {"lisans": "AYT-30D-QYVX", "sure_gun": 30, "plan": "pro"},
+    "pro_hdtz":  {"lisans": "TCB-30D-KFVBN", "sure_gun": 9999, "hwid": "", "kim_bu": ""}
 }
