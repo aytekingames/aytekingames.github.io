@@ -1,15 +1,4 @@
 {
   "admin": {"sure_gun": 9999, "plan": "pro", "lisans_hash": "46b83ea231e6f88c6901b0b2f39488cf6fa4d245057f2a5865d21b6452092542"},
-  "user_x9b2": {"lisans": "AYT-7D-K9M2", "sure_gun": 7, "lisans_hash": "e673e2cfddafcb2f6b7d5ebd3a1af42f834f1f0586596c303a6ff207102d28bc"},
-  "user_m4k2": {"lisans": "AYT-7D-P4T1", "sure_gun": 7, "lisans_hash": "6a259c75453e820d2ebc8de67bce2b0da4da91e900d6e8b7ea375016ea7a847f"},
-  "pro_b9x2": {"lisans": "AYT-30D-V4C2", "sure_gun": 30, "plan": "pro", "lisans_hash": "f1d99927420542e1ef43b378614bd5ed98db4c3b57c4d51e5ef5313e2acee3f4"},
-  "user_ds9w": {"lisans": "AYT-7D-6TGQ", "sure_gun": 7, "lisans_hash": "fe2cbe84e5bb74d1a4ec32a410124a219d1a044d541b2ca3340dcd81e6c4ae44"},
-  "user_d97b": {"lisans": "AYT-7D-FH9C", "sure_gun": 7, "lisans_hash": "f2c68356ea696cd6842914b5ac3cac2e737f63c98ba0a570b68c6a02ef5372f5"},
-  "user_38bb": {"lisans": "AYT-30D-22QE", "sure_gun": 30, "lisans_hash": "41bbcfabd806806c39f5570d0db23af3176693953d8636d03a94b455da629b07"},
-  "user_yy5f": {"lisans": "AYT-30D-AVQ9", "sure_gun": 30, "lisans_hash": "98fb698762c8bda203bb1648308ec2655cf2c114dce2f7c780ce178c5ffa7ce0"},
-  "pro_27z6": {"lisans": "AYT-7D-KAB7", "sure_gun": 7, "plan": "pro", "lisans_hash": "9bb9d0d67eb6738c99ea5cf1aa9f95af7862ba7ce53e242bd9bb4fcac9bad9b3"},
-  "pro_cj7k": {"lisans": "AYT-7D-JYL7", "sure_gun": 7, "plan": "pro", "lisans_hash": "f3f0bc6df515f776fac2dbd46b4204c6487f678f53be6a7bb6e39e8e46104b2a"},
-  "pro_aq42": {"lisans": "AYT-30D-WACC", "sure_gun": 30, "plan": "pro", "lisans_hash": "e2846293b09148b8772831c375f692301348f6d5db6778e0c38394d8f51d5992"},
-  "pro_ntzz": {"lisans": "AYT-30D-QYVX", "sure_gun": 30, "plan": "pro", "lisans_hash": "66cf36f7c53ad3c0b318514645df65a3be5f9762d899df7f8ed6fd10c2319251"},
-  "pro_hdtz": {"lisans": "TCB-30D-KFVBN", "sure_gun": 30, "kim_bu": "Callum Thumwood", "lisans_hash": "a810c8235137bde80e1b11a0ae93ce4692ab73f595f1c90f6efac6b3fa09b62f"}
+  "pro_hdtz": {"sure_gun": 30, "kim_bu": "Callum Thumwood", "lisans_hash": "a810c8235137bde80e1b11a0ae93ce4692ab73f595f1c90f6efac6b3fa09b62f"}
 }
